@@ -34,9 +34,9 @@ namespace Submission
 open _root_.Helpers.WithCompanions
 open _root_.Helpers
 namespace Helpers
-def first : Nat := sorry
-theorem second_eq : first + rootHelper + preHole = first + 141 := sorry
-theorem third_eq : postHole + ({ value := 0 } : WithCompanions).value = 1000 := sorry
+def first : Nat := 0
+theorem second_eq : first + rootHelper + preHole = first + 141 := by norm_num [rootHelper, preHole]
+theorem third_eq : postHole + ({ value := 0 } : WithCompanions).value = 1000 := by norm_num [postHole]
 
 end Helpers
 

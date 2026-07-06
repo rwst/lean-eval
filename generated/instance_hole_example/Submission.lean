@@ -9,7 +9,7 @@ has no non-hole declarations and the generator does not need a
 
 namespace Submission
 
-def WidgetCarrier : Type := sorry
-instance instInhabitedWidget : Inhabited WidgetCarrier := sorry
+def WidgetCarrier : Type := Unit
+instance instInhabitedWidget : Inhabited WidgetCarrier := ⟨()⟩
 
 end Submission

@@ -10,7 +10,7 @@ should accept it.
 
 namespace Submission
 
-def foo : Nat := sorry
-theorem foo_def : foo = 37 := sorry
+def foo : Nat := 37
+theorem foo_def : foo = 37 := rfl
 
 end Submission

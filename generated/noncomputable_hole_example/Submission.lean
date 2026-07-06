@@ -14,9 +14,9 @@ declaration keyword would produce invalid syntax.
 
 namespace Submission
 
-def RWidget : Type := sorry
-noncomputable instance instInhabitedRWidget : Inhabited RWidget := sorry
-noncomputable def rwidgetPoint : RWidget := sorry
-theorem rwidgetPoint_default : rwidgetPoint = (default : RWidget) := sorry
+def RWidget : Type := ℝ
+noncomputable instance instInhabitedRWidget : Inhabited RWidget := ⟨(0 : ℝ)⟩
+noncomputable def rwidgetPoint : RWidget := (0 : ℝ)
+theorem rwidgetPoint_default : rwidgetPoint = (default : RWidget) := rfl
 
 end Submission
